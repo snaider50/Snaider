@@ -1,0 +1,53 @@
+/* styles.css */
+
+/* General page styling */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #f1f8e9);
+  margin: 0;
+  padding: 40px;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Paragraph styling */
+p {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #004d40;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Ordered list styling */
+ol {
+  list-style-type: decimal-leading-zero;
+  padding: 20px 40px;
+  background: #ffffff;
+  border: 2px solid #cfd8dc;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: 0 auto; /* centers the list */
+  box-shadow: 4px 4px 12px rgba(0,0,0,0.1);
+}
+
+/* List item styling */
+li {
+  padding: 10px;
+  font-size: 1.1em;
+  border-bottom: 1px solid #e0e0e0;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Remove border from last item */
+li:last-child {
+  border-bottom: none;
+}
+
+/* Hover effect for list items */
+li:hover {
+  background: #b2dfdb;
+  cursor: pointer;
+  transform: scale(1.02);
+}
+
